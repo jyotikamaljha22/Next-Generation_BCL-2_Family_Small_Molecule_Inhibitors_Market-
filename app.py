@@ -117,6 +117,23 @@ CHAPTERS = {
     "5. Key Market Drivers": r'''
 <div class="chapter-content">
 <h1>5. Key Market Drivers</h1>
+<p>The primary driver of the BCL‑2 market’s upward trajectory is the regulatory validation and rapid adoption of fixed‑duration, all‑oral combination regimens. In February 2026 the FDA’s approval of the acalabrutinib + venetoclax doublet marked a watershed moment, establishing the first 100 percent oral, time‑limited regimen for previously untreated CLL patients. This trend is strategically favourable for InnoCare, as it validates the commercial logic of combining a BTK inhibitor with a BCL‑2 inhibitor to achieve deeper remissions while allowing patients the benefit of a treatment‑free interval.</p>
+<p>A second critical driver is the move toward undetectable minimal residual disease (uMRD) as a surrogate for clinical benefit and a guide for treatment cessation. Clinical evidence has demonstrated that BTKi+BCL‑2 combinations can drive uMRD rates significantly higher than BCL‑2 monotherapy or BCL‑2 combined with anti‑CD20 antibodies. For payers and clinicians the ability to stop therapy once a patient reaches uMRD represents a functional cure model that reduces long‑term toxicity and financial burden of chronic treatment.</p>
+<p>Finally, the increasing incidence of haematologic malignancies due to the global geriatric population shift ensures a growing volume of eligible patients. As diagnosis rates improve in regions like China and the Rest of World, the addressable patient pool for BCL‑2 inhibitors is expected to expand from roughly 230,000 in 2025 to over 290,000 by 2035 across the core indications. The following drivers collectively underpin the robust growth projections for the market.</p>
+</div>
+''',
+
+    "6. Market Challenges and Restraints": r'''
+<div class="chapter-content">
+<h1>6. Market Challenges and Restraints</h1>
+<p>Despite the optimistic growth outlook the market faces significant operational and clinical restraints. The risk of tumour lysis syndrome (TLS) remains the most formidable barrier to broad adoption of the class. Even with next‑generation assets, the memory of severe TLS events in early venetoclax trials continues to influence physician prescribing behaviour, particularly in community settings where the nursing and laboratory infrastructure required for intensive monitoring may be less robust. Any safety signal involving fatal TLS or grade 3/4 neutropenia in pivotal trials for mesutoclax or sonrotoclax could lead to restrictive labelling and significantly slower uptake.</p>
+<p>Furthermore, the failure of the Phase III VERONA trial in MDS has introduced scepticism regarding the translation of BCL‑2 success from AML to MDS. In MDS the pathophysiology is characterised by a higher degree of clonal complexity and a potentially different reliance on BCL‑2 for survival compared with AML blasts. This failure suggests that next‑generation inhibitors will need to provide compelling overall survival benefits to secure favourable reimbursement and guideline positioning in the MDS space.</p>
+<p>Economic restraints are also intensifying. In the United States the implementation of the Inflation Reduction Act allows for government price negotiations on high‑spend Medicare drugs, which could impact the long‑term revenue potential of BCL‑2 inhibitors that have been on the market for extended periods. In Europe, stringent health technology assessment (HTA) requirements mean that incremental improvements in safety or convenience may not be sufficient to secure premium pricing unless accompanied by superior progression‑free survival or overall survival compared with the first‑generation benchmark. Collectively these challenges highlight the need for differentiated value propositions and careful risk management.</p>
+</div>
+''',
+    "5. Key Market Drivers": r'''
+<div class="chapter-content">
+<h1>5. Key Market Drivers</h1>
 <p>The primary driver of the BCL‑2 market’s upward trajectory is regulatory validation and rapid adoption of fixed‑duration all‑oral combination regimens. In 2026 the FDA approved a doublet consisting of acalabrutinib and venetoclax, establishing the first 100&nbsp;percent oral time‑limited regimen for previously untreated CLL patients. This trend is strategically favourable for InnoCare, as it validates the logic of combining a BTK inhibitor with a BCL‑2 inhibitor to achieve deeper remissions while allowing patients a treatment‑free interval.</p>
 <p>A second driver is the move toward undetectable minimal residual disease (uMRD) as a surrogate for clinical benefit and a guide for treatment cessation. Evidence from trials such as SEQUOIA and SYMPATICO shows that BTKi plus BCL‑2 combinations drive uMRD rates significantly higher than BCL‑2 monotherapy or BCL‑2 combined with anti‑CD20 antibodies. For payers and clinicians the ability to stop therapy once a patient reaches uMRD represents a functional cure model that reduces long‑term toxicity and financial burden of chronic treatment.</p>
 <p>Finally, the increasing incidence of hematologic malignancies due to global population ageing ensures a growing volume of eligible patients. As diagnosis rates improve in regions like China and the Rest of the World, the addressable patient pool for BCL‑2 inhibitors is expected to expand from roughly 230,000 in 2025 to over 290,000 by 2035 across the four core indications.</p>
@@ -130,16 +147,180 @@ CHAPTERS = {
 <p>Economic restraints are intensifying. In the United States implementation of the Inflation Reduction Act allows government price negotiations on high‑spend Medicare drugs, which could impact long‑term revenue potential of BCL‑2 inhibitors on the market. In Europe, stringent health technology assessment requirements mean that incremental improvements in safety or convenience may not be sufficient to secure premium pricing unless accompanied by superior progression‑free or overall survival compared with the first‑generation benchmark.</p>
 </div>
 ''',
-    # Additional chapters (7–21) have been truncated for brevity.  Follow the same
-    # pattern when populating the remaining sections of the report.  You can
-    # extend this dictionary with more content or leave empty strings for
-    # chapters that do not require display.
+    # Additional chapters are defined below to complete the report.  All
+    # superscript references have been removed for clarity.
     "7. Market Trends and Innovations": r'''
 <div class="chapter-content">
 <h1>7. Market Trends and Innovations</h1>
 <p>A defining trend for the next decade is the accelerated regulatory pathway for domestic hematology assets in China. Innovative Chinese biotechs now compete directly with multinational corporations by utilising China’s Breakthrough Therapy Designation (BTD) to fast‑track approvals. Mesutoclax was the first BCL‑2 inhibitor to receive BTD in China for BTKi‑treated relapsed/refractory MCL, illustrating how local regulatory support can provide a significant time‑to‑market advantage. This trend is not isolated: Ascentage’s lisaftoclax achieved a July 2025 approval in China, establishing a domestic proof of concept for next‑generation BCL‑2 inhibitors.</p>
 <p>Technological innovation is moving beyond simple small‑molecule inhibition toward targeted protein degradation. BCL‑2 degraders such as proteolysis‑targeting chimeras (PROTACs) are in early clinical development. These agents recruit the cell’s own waste disposal machinery to eliminate the BCL‑2 protein entirely, rather than simply blocking its active site. This has the potential to overcome point mutations in BCL‑2—such as the G101V mutation—that frequently cause resistance to traditional BH3 mimetics like venetoclax.</p>
 <p>Additionally, development of so‑called mutation‑blind inhibitors is gaining traction. As patients are treated with BCL‑2 inhibitors in earlier lines, the emergence of resistant clones becomes a major clinical challenge. Innovation is currently focused on finding molecules that can bind to alternative pockets of the BCL‑2 protein or target upregulation of compensatory pro‑survival proteins like MCL‑1 or BCL‑xL, which often co‑emerge as resistance mechanisms.</p>
+</div>
+''',
+    "8. Competitive Intelligence and Benchmarking": r'''
+<div class="chapter-content">
+<h1>8. Competitive Intelligence and Benchmarking</h1>
+<p>The competitive environment for selective BCL‑2 inhibitors is increasingly crowded, necessitating a granular benchmarking approach. Venetoclax remains the established benchmark, possessing a formidable head‑start in clinical validation, label breadth and physician mindshare. However, its “convenience” and “safety” scores are relatively low due to the five‑week titration requirement and the known risk of TLS.</p>
+<p>Next‑generation challengers like mesutoclax and sonrotoclax are positioned specifically to exploit these vulnerabilities. Sonrotoclax is currently the most visible global competitor, pursuing a superiority strategy in frontline CLL via the CELESTIAL‑TNCLL Phase III trial. Meanwhile, mesutoclax distinguishes itself through its exceptional combination fit, particularly when paired with orelabrutinib. The ability of InnoCare to own both components of the doublet allows for optimised dose levels and a cohesive commercial narrative that can be tailored to specific regional needs.</p>
+<p>The following table summarises a high‑level competitive comparison across several product characteristics.</p>
+<table>
+  <thead>
+    <tr>
+      <th>Parameter</th>
+      <th>Venetoclax</th>
+      <th>Mesutoclax</th>
+      <th>Sonrotoclax</th>
+      <th>Lisaftoclax</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>Target Selectivity</td><td>High</td><td>Very High</td><td>Very High</td><td>High</td></tr>
+    <tr><td>Dose Ramp‑up</td><td>5 Weeks</td><td>Potential 1–2 Weeks</td><td>Simplified</td><td>Rapid</td></tr>
+    <tr><td>Primary Advantage</td><td>Established</td><td>Combination Control</td><td>Global Scale</td><td>First China Next‑Gen</td></tr>
+    <tr><td>Weakness</td><td>TLS Complexity</td><td>US Timing</td><td>Backbone Dependence</td><td>Less Global Data</td></tr>
+    <tr><td>Status (2025)</td><td>Approved</td><td>Phase III</td><td>NDA Submission</td><td>China Approved</td></tr>
+  </tbody>
+</table>
+</div>
+''',
+    "9. Key Companies With Market-Leading Assets": r'''
+<div class="chapter-content">
+<h1>9. Key Companies With Market‑Leading Assets</h1>
+<p>AbbVie, in partnership with Roche/Genentech, continues to be the dominant force in the BCL‑2 market, managing venetoclax as a multi‑billion dollar franchise. Their strategic focus has shifted toward defending market share through lifecycle management, including all‑oral label expansions and investigation into new indications like multiple myeloma. AbbVie’s extensive commercial network and established access in the US and EU5 provide a massive barrier to entry for any new competitor.</p>
+<p>Ascentage Pharma has emerged as a major player in the China market, having successfully commercialised lisaftoclax for CLL. With nine global registrational trials ongoing, Ascentage is the first China‑origin biotech to demonstrate that a second selective BCL‑2 inhibitor can achieve commercial viability, reporting $10.1 million in sales in just the first five months of its China launch. BeOne Medicines, utilising the development engine formerly associated with BeiGene, is positioning sonrotoclax as a global best‑in‑class agent, leveraging the multi‑regional success of the BTK inhibitor zanubrutinib to pull its BCL‑2 asset into global dominance.</p>
+</div>
+''',
+    "10. Emerging Players and Disruptive Start‑ups": r'''
+<div class="chapter-content">
+<h1>10. Emerging Players and Disruptive Start‑ups</h1>
+<p>The apoptosis market is also seeing disruption from players targeting solid tumours and resistant haematologic clones. AstraZeneca’s AZD0466 is an innovative dendrimer‑conjugated BCL‑2/BCL‑xL inhibitor that aims to deliver potent apoptosis‑inducing therapy while sparing platelets from BCL‑xL‑mediated destruction. If successful, this could expand the class into solid tumour indications where BCL‑2 inhibitors have historically struggled.</p>
+<p>Newave Pharmaceutical is another player to watch, with assets like LP‑118 and LP‑108 designed to be mutation‑blind inhibitors. These compounds could carve out a significant second‑line niche by treating patients who have progressed on either venetoclax or next‑generation inhibitors. Additionally, the rise of reversible BTK inhibitors like Eli Lilly’s Jaypirca (pirtobrutinib) creates a complex sequencing dynamic; mesutoclax must be positioned either before, after or in combination with these agents to maintain its relevance in the relapsed/refractory setting.</p>
+</div>
+''',
+    "11. Regional Landscape and Adoption Outlook": r'''
+<div class="chapter-content">
+<h1>11. Regional Landscape and Adoption Outlook</h1>
+<p>The global distribution of BCL‑2 value is highly uneven, with the United States remaining the largest and most profitable region. The US market reached an estimated $1.8 billion in 2025 and is projected to exceed $5.1 billion by 2035. This dominance is driven by high per‑patient pricing and a rapid adoption curve for frontline combination regimens.</p>
+<p><strong>United States:</strong> In the US, the market is primarily volume‑driven in the older adult population where intensive chemotherapy is not an option. The success of next‑gen entrants will depend on their ability to secure a first‑line label, as the majority of BCL‑2 value is increasingly front‑loaded in the treatment journey. The realised net price for next‑generation assets in the US is projected to be around $130,000 to $140,000 per year at launch, significantly higher than the eroding net price of venetoclax, which is expected to fall toward $51,000 by 2035.</p>
+<p><strong>China:</strong> China represents the most dynamic regional opportunity. While total revenue is lower than in the US—projected at $147.1 million by 2035—the growth rate is accelerated by rapid integration of domestic assets into the NRDL. China has already seen a shift away from a venetoclax monopoly, with lisaftoclax capturing 15 percent of the selective BCL‑2 class share within months of its 2025 launch. For mesutoclax, the China market is the primary launch wedge, with revenue expected to begin in 2027 and reach $51 million by 2035.</p>
+<p><strong>EU5 and ROW:</strong> The EU5 market is characterised by moderate growth and significant pricing pressure. Total revenue is projected to reach $2.28 billion by 2035. Adoption in Europe is highly sensitive to HTA decisions; for example, the “Service Médical Rendu” in France will determine the level of reimbursement based on whether the drug offers a major or minor clinical advance over existing standards. The Rest of World segment, reaching $747 million by 2035, is driven by improving diagnostic rates and expanding healthcare infrastructure in Southeast Asia and Latin America.</p>
+<p>The following table summarises the regional market revenue projections (USD Millions).</p>
+<table>
+  <thead>
+    <tr>
+      <th>Region</th>
+      <th>2025</th>
+      <th>2030</th>
+      <th>2035</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>United States</td><td>1,802.09</td><td>3,263.15</td><td>5,151.18</td></tr>
+    <tr><td>China</td><td>48.17</td><td>106.45</td><td>147.12</td></tr>
+    <tr><td>EU5</td><td>756.92</td><td>1,401.40</td><td>2,283.62</td></tr>
+    <tr><td>Rest of World</td><td>208.68</td><td>373.63</td><td>747.71</td></tr>
+    <tr><td><strong>Global Total</strong></td><td><strong>2,815.87</strong></td><td><strong>5,144.63</strong></td><td><strong>8,329.63</strong></td></tr>
+  </tbody>
+</table>
+</div>
+''',
+    "12. End‑User Dynamics and Use Case": r'''
+<div class="chapter-content">
+<h1>12. End‑User Dynamics and Use Case</h1>
+<p>The primary end‑users for BCL‑2 inhibitors are haematologists‑oncologists operating within specialty cancer centres and academic medical institutions. These facilities have the necessary infrastructure to manage the ramp‑up phase of BCL‑2 therapy, which involves frequent blood draws and potential inpatient admission for high‑risk TLS patients.</p>
+<p>However, a major shift in use case is occurring. Clinical trial designs for mesutoclax and sonrotoclax are increasingly prioritising outpatient administration. By demonstrating that next‑generation inhibitors have a more predictable first‑dose safety profile, manufacturers hope to move these agents into the community oncology setting, where over 60 percent of US cancer patients receive treatment. This transition is essential for maximising volume, as many community oncologists currently refer their complex BCL‑2 patients to academic centres, often losing control of the patient’s long‑term care.</p>
+<p>In indications like AML, the use case is defined by the unfit patient—typically age 75 and older or with comorbidities that preclude intensive induction chemotherapy. In this setting, the BCL‑2 inhibitor plus HMA doublet has become the backbone of care, displacing older, less effective monotherapies. For mesutoclax, proving a better haematologic toxicity profile (lower rates of grade 3/4 neutropenia) in this fragile population is a major opportunity for displacement.</p>
+</div>
+''',
+    "13. R&D and Technological Innovation Pipeline": r'''
+<div class="chapter-content">
+<h1>13. R&D and Technological Innovation Pipeline</h1>
+<p>The R&D pipeline is dominated by two themes: triplet combinations and mutation‑blind inhibitors. Triplets—the combination of a BTK inhibitor, a BCL‑2 inhibitor and an anti‑CD20 antibody—aim to maximise the depth of remission. Trials like CELESTIAL are evaluating whether these three‑drug combinations can drive uMRD rates so high that the vast majority of patients can stop therapy after 12 months and remain in remission for five or more years.</p>
+<p>For InnoCare the R&D innovation focuses on the synergy between orelabrutinib and mesutoclax. The company is exploring whether the specific pharmacokinetic profile of orelabrutinib—achieving 100 percent BTK occupancy with once‑daily dosing—allows for a more potent priming effect, making subsequent BCL‑2 inhibition more effective.</p>
+<p>Resistance biology is also driving the next wave of innovation. Research into the upregulation of MCL‑1 as a bypass mechanism in venetoclax‑resistant AML has led to the development of early‑stage selective MCL‑1 inhibitors. While these are not yet ready for the core market, their development as rescue combinations for mesutoclax is a high‑priority strategic area.</p>
+</div>
+''',
+    "14. Clinical Trial and Regulatory Landscape": r'''
+<div class="chapter-content">
+<h1>14. Clinical Trial and Regulatory Landscape</h1>
+<p>The clinical trial landscape for selective BCL‑2 inhibitors is characterised by an unprecedented level of head‑to‑head activity. Sonrotoclax is currently involved in the global CELESTIAL Phase III programme, which includes a superiority arm against a venetoclax‑based regimen. This trial is crucial because it aims to provide the definitive evidence‑based justification for displacing the first‑generation class globally.</p>
+<p>InnoCare has achieved significant regulatory momentum in China. The registrational Phase III study of mesutoclax plus orelabrutinib in first‑line CLL/SLL completed patient enrolment in just 10 months, demonstrating both investigator enthusiasm and high unmet need for domestic innovative regimens. In the US the regulatory path is more traditional; the FDA’s clearance of an IND for mesutoclax in AML/MDS allows for global expansion, but full approval will likely require randomised data showing a clear benefit in progression‑free or overall survival compared to venetoclax plus azacitidine.</p>
+<p>The regulatory environment is becoming more demanding regarding long‑term safety. As BCL‑2 inhibitors move into the frontline, regulators like the FDA and EMA are increasingly concerned about secondary malignancies and long‑term haematologic suppression. This places a high burden on manufacturers to provide robust five‑year follow‑up data as part of their post‑marketing commitments.</p>
+<p>The table below outlines key ongoing clinical programmes, their indication, phase and strategic importance.</p>
+<table>
+  <thead>
+    <tr><th>Program</th><th>Indication</th><th>Phase</th><th>Strategic Importance</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>CELESTIAL‑TNCLL</td><td>1L CLL</td><td>III</td><td>Aims for global superiority over venetoclax.</td></tr>
+    <tr><td>GLORA‑2</td><td>1L CLL</td><td>III</td><td>Primary global first‑line challenger for lisaftoclax.</td></tr>
+    <tr><td>InnoCare MCL Ph II</td><td>r/r MCL</td><td>II/Registrational</td><td>Exploits China BTD for faster launch.</td></tr>
+    <tr><td>InnoCare CLL Ph III</td><td>1L CLL</td><td>III</td><td>Foundation of mesutoclax first‑line China revenue.</td></tr>
+  </tbody>
+</table>
+</div>
+''',
+    "15. Pipeline and Competitive Landscape (2030–2035)": r'''
+<div class="chapter-content">
+<h1>15. Pipeline and Competitive Landscape (2030–2035)</h1>
+<p>By the decade’s end the BCL‑2 landscape will transition from a benchmark‑led market to a competitive oligopoly. Venetoclax revenue is expected to plateau at approximately $2.82 billion in 2030 and then decline to $2.29 billion by 2035 as next‑generation inhibitors successfully displace its share in the frontline setting.</p>
+<p>The competitive dynamics will be dominated by two players: sonrotoclax and mesutoclax. Sonrotoclax is projected to be the market leader among branded next‑generation entrants, reaching $3.07 billion by 2035, supported by its early global registrational strategy and partnership‑driven scale. Mesutoclax is forecast to capture $1.85 billion in global revenue by 2035, representing a 22.2 percent share of the total selective BCL‑2 market. The competitive moat for mesutoclax will be its dominance in the BTKi‑refractory MCL segment and its performance in the China market, where it is expected to capture nearly 35 percent of the BCL‑2 class revenue.</p>
+<p>Lisaftoclax, while an early mover, is expected to maintain a steady revenue stream of approximately $1.12 billion by 2035. Its position is bolstered by its broad development across both lymphoid and myeloid malignancies, including its status as the first domestic BCL‑2 inhibitor approved in China.</p>
+</div>
+''',
+    "16. Recent Developments, Opportunities, and Restraints": r'''
+<div class="chapter-content">
+<h1>16. Recent Developments, Opportunities, and Restraints</h1>
+<p>The most significant recent development for mesutoclax was the release of its ASH 2025 clinical data. In relapsed/refractory MCL, mesutoclax monotherapy demonstrated an ORR of 87.5 percent and a CRR of 46.9 percent, with no dose‑limiting toxicities or TLS events observed across the 50–150 mg dose range. This safety profile is particularly compelling as it suggests that mesutoclax could be initiated with a much simpler ramp‑up than venetoclax, addressing one of the major restraints for the class.</p>
+<p>Another critical opportunity lies in the AML expansion wedge. In treatment‑naïve AML, the combination of mesutoclax and azacitidine achieved a composite CR rate of 92 percent, with 82.6 percent of patients achieving uMRD. Crucially, the 90‑day mortality rate was 0 percent, compared to historical rates of around 20 percent with venetoclax, providing a powerful differentiator for hospital‑based adoption.</p>
+<p>However, the MDS restraint continues to loom large. The failure of the VERONA trial has cooled investor and clinical expectations for BCL‑2 in MDS. To succeed here, mesutoclax will need to demonstrate that its superior selectivity and potency translate into an OS benefit that the first‑generation class could not achieve.</p>
+</div>
+''',
+    "17. Investment and Future Outlook": r'''
+<div class="chapter-content">
+<h1>17. Investment and Future Outlook</h1>
+<p>The investment outlook for the BCL‑2 class remains strong, driven by the shift toward high‑value, fixed‑duration regimens. InnoCare Pharma’s achievement of its first annual profit in 2025 (RMB 644 million) is a major milestone, providing the financial stability required to fund multinational registrational trials for mesutoclax. Strategic business development deals, such as the $2 billion collaboration with Zenas for the autoimmune pipeline, further de‑risk the company’s broader oncology goals by ensuring a diversified revenue stream.</p>
+<p>The future outlook for 2035 is one of curative intent. As BCL‑2 inhibitors are used earlier and more aggressively in combination with next‑generation BTK inhibitors and bispecific antibodies, the definition of treatment success in CLL will shift from long‑term survival to total disease eradication. The potential for mesutoclax to become a cornerstone of these triple‑combination regimens represents its ultimate long‑term value driver.</p>
+</div>
+''',
+    "18. Evolving Landscape: Beyond BCL‑2 Selectivity": r'''
+<div class="chapter-content">
+<h1>18. Evolving Landscape: Beyond BCL‑2 Selectivity</h1>
+<p>As the selective BCL‑2 inhibitor market matures, the next frontier will be managing the complexity of the broader apoptosis pathway. Myeloid cells frequently adapt to BCL‑2 inhibition by upregulating other pro‑survival proteins, most notably MCL‑1 and BCL‑xL. While this report focuses on BCL‑2‑selective agents, the commercial long‑term viability of the class is dependent on the development of next‑line rescue therapies.</p>
+<p>Furthermore, the rise of bispecific antibodies (e.g., epcoritamab) and CAR‑T therapies in B‑cell malignancies creates a competitive ceiling for BCL‑2 inhibitors. If immunotherapy can provide deeper, more durable remissions than small‑molecule doublets, the use of BCL‑2 inhibitors may eventually be confined to specific high‑risk populations or as a pre‑conditioning tool to reduce tumour burden before CAR‑T administration.</p>
+</div>
+''',
+    "19. Market Outlook: US, Europe, and Asia‑Pacific": r'''
+<div class="chapter-content">
+<h1>19. Market Outlook: US, Europe, and Asia‑Pacific</h1>
+<p>The global market outlook is characterised by divergent regional compound annual growth rates (CAGRs). The US will maintain the highest absolute value but lower growth rates as the market reaches saturation. Europe will see steady adoption supported by the increasing number of unfit elderly patients. Asia‑Pacific, led by China, will exhibit the fastest growth, as domestic innovative drug approvals outpace global averages.</p>
+<p>The table below summarises the CAGR by region and highlights the strategic focus for each.</p>
+<table>
+  <thead><tr><th>Region</th><th>2025–2035 CAGR</th><th>Strategic Focus</th></tr></thead>
+  <tbody>
+    <tr><td>United States</td><td>11.08%</td><td>Superior frontline labels and outpatient safety.</td></tr>
+    <tr><td>China</td><td>11.81%</td><td>NRDL inclusion and domestic regimen control.</td></tr>
+    <tr><td>EU5</td><td>11.68%</td><td>HTA‑supported fixed‑duration value play.</td></tr>
+    <tr><td>Rest of World</td><td>13.62%</td><td>Diagnosis rate expansion and leukaemia awareness.</td></tr>
+  </tbody>
+</table>
+</div>
+''',
+    "20. Strategic Landscape: M&A, Partnerships, and Collaborations": r'''
+<div class="chapter-content">
+<h1>20. Strategic Landscape: M&A, Partnerships, and Collaborations</h1>
+<p>Globalisation is the dominant theme of the strategic landscape. China‑origin biotechs like InnoCare and Ascentage are no longer content with domestic leadership; they are actively seeking global partnerships to navigate the US and EU regulatory environments. InnoCare’s collaborations with Zenas and Prolium are symptomatic of a broader trend where regional biotechs provide the innovation, while global partners provide the clinical and commercial heavy lifting in Western markets.</p>
+<p>Consolidation is also likely. Large pharmaceutical companies with established haematology franchises but ageing pipelines (e.g., Gilead, Eli Lilly) are viewed as potential acquirers of next‑generation BCL‑2 assets. The acquisition of a cleaner or more potent BCL‑2 inhibitor would allow these companies to offer complete internal doublets (BTKi + BCL‑2), replicating the strategic advantage currently held by InnoCare.</p>
+</div>
+''',
+    "21. Strategic Recommendations for Industry Leadership": r'''
+<div class="chapter-content">
+<h1>21. Strategic Recommendations for Industry Leadership</h1>
+<p>For InnoCare Pharma to secure a position of industry leadership in the BCL‑2 market, four strategic imperatives are recommended.</p>
+<p><strong>First</strong>, the company must maximise its China first‑mover advantage in BTKi‑refractory MCL. This is a high‑unmet‑need population where mesutoclax can establish a premium reputation and build real‑world evidence that can be used to support its global expansion.</p>
+<p><strong>Second</strong>, the all‑oral, client‑controlled doublet should be the central marketing pillar. InnoCare should emphasise that its control over both mesutoclax and orelabrutinib allows for a more unified treatment experience and potentially a more attractive bundled price point for hospital systems and payers compared to regimens that require sourcing from two different manufacturers.</p>
+<p><strong>Third</strong>, InnoCare must aggressively pursue outpatient‑ready safety data. If registrational trials can definitively show that mesutoclax does not require the same five‑week titration or intensive laboratory monitoring as the first‑generation benchmark, the drug can capture the vast and underserved community oncology market in the US.</p>
+<p><strong>Finally</strong>, the displacement‑led strategy must be the core of the 2030–2035 commercial plan. The majority of mesutoclax revenue ($1.24 billion out of $1.85 billion) will come from switching patients away from the venetoclax benchmark. Success therefore hinges not just on clinical superiority, but on a frictionless switching narrative that makes it easy for clinicians to transition their established patients to the next‑generation standard.</p>
 </div>
 ''',
     # other chapters omitted for brevity
@@ -649,6 +830,9 @@ def revenue_patients_chart() -> None:
     fig.update_yaxes(title_text="Revenue ($Mn)", secondary_y=False)
     fig.update_yaxes(title_text="Patients (k)", secondary_y=True)
     style_plot(fig, "Revenue vs. addressable patients", 380)
+    # Position legend below the chart to avoid overlapping with data
+    # Position legend below the chart to avoid overlap
+    fig.update_layout(legend=dict(orientation="h", x=0, y=-0.35, yanchor="bottom"))
     st.plotly_chart(fig, use_container_width=True)
 
 def indication_bar_chart() -> None:
@@ -661,6 +845,8 @@ def indication_bar_chart() -> None:
     fig.update_layout(barmode="stack")
     fig.update_yaxes(title_text="Revenue ($Mn)")
     style_plot(fig, "2035 indication revenue mix", 360)
+    # Position legend below the chart
+    fig.update_layout(legend=dict(orientation="h", x=0, y=-0.35, yanchor="bottom"))
     st.plotly_chart(fig, use_container_width=True)
 
 def indication_series_chart() -> None:
@@ -671,6 +857,8 @@ def indication_series_chart() -> None:
         color_discrete_sequence=[BURGUNDY, "#B07A92", "#D7B2C0", "#E8C7D5"]
     )
     style_plot(fig, "Revenue by indication (2025–2035)", 380)
+    # Position legend below the chart
+    fig.update_layout(legend=dict(orientation="h", x=0, y=-0.35, yanchor="bottom"))
     st.plotly_chart(fig, use_container_width=True)
 
 def region_series_chart() -> None:
@@ -681,6 +869,8 @@ def region_series_chart() -> None:
         color_discrete_sequence=[BURGUNDY, "#B07A92", "#D7B2C0"]
     )
     style_plot(fig, "Regional revenue by year", 380)
+    # Position legend below the chart
+    fig.update_layout(legend=dict(orientation="h", x=0, y=-0.35, yanchor="bottom"))
     st.plotly_chart(fig, use_container_width=True)
 
 def scenario_sensitivity_chart() -> None:
@@ -693,6 +883,8 @@ def scenario_sensitivity_chart() -> None:
         ))
     fig.update_yaxes(title_text="Revenue ($Mn)")
     style_plot(fig, "Scenario sensitivity (2025–2035)", 360)
+    # Position legend below the chart
+    fig.update_layout(legend=dict(orientation="h", x=0, y=-0.35, yanchor="bottom"))
     st.plotly_chart(fig, use_container_width=True)
 
 def mesutoclax_growth_chart() -> None:
@@ -706,6 +898,8 @@ def mesutoclax_growth_chart() -> None:
     ))
     fig.update_yaxes(title_text="Revenue ($Mn)")
     style_plot(fig, "Mesutoclax revenue growth", 360)
+    # Position legend below the chart
+    fig.update_layout(legend=dict(orientation="h", x=0, y=-0.35, yanchor="bottom"))
     st.plotly_chart(fig, use_container_width=True)
 
 def competitor_share_chart() -> None:
@@ -716,6 +910,8 @@ def competitor_share_chart() -> None:
         color_discrete_sequence=[BURGUNDY, "#D7B2C0"]
     )
     style_plot(fig, "Select competitor share comparison", 360)
+    # Position legend below the chart
+    fig.update_layout(legend=dict(orientation="h", x=0, y=-0.35, yanchor="bottom"))
     st.plotly_chart(fig, use_container_width=True)
 
 # Chart insertion based on chapter titles
